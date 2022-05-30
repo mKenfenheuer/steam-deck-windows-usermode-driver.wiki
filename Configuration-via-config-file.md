@@ -36,7 +36,7 @@ To customize a button layout for a specific game, add the executable as an agume
 `[buttons,speed.exe]` (Custom button layout for the executable speed.exe)
 
 ## Section "axes"
-Use the section "buttons" to customize your axis mappings. Axismapping is defined as follows:
+Use the section "axes" to customize your axis mappings. Axis mapping is defined as follows:
 
 `[HardwareAxis]=[EmulatedAxis][,activate=ButtonActivator(HardwareButton)][,inverted=true/false]`
 
