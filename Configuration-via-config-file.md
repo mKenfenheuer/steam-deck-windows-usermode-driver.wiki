@@ -5,18 +5,19 @@ The general section defines layout independent behaviour such as when to emulate
 Use mode to specify the mode of operation. `whitelist` will only enable SWICD emulation if a whitelisted process is running. `blacklist` will prevent SWICD emulation if a blacklisted process is running. Default is `blacklist`.
 
 ### "blacklist"
-use blacklist to prevent SWICD from emulating input if a process with the same executable name is running. The mode must be set to blacklist, if not this setting is ignored.
+Use blacklist to prevent SWICD from emulating input if a process with the same executable name is running. The mode must be set to blacklist or combined, if not this setting is ignored.
 
 Example:
-
-`whitelist=speed.exe` (This will enable emulation of input if the executable speed.exe is running)
+`blacklist=steam.exe` (This will prevent SWICD from emulating input if steam is running)
 
 ### "whitelist"
-use blacklist to prevent SWICD from emulating input if a process with the same executable name is running. The mode must be set to blacklist, if not this setting is ignored.
+Use whitelist to prevent SWICD from emulating input unless a process with the same executable name is running. The mode must be set to whitelist or combined, if not this setting is ignored.
 
 Example:
+`whitelist=speed.exe` (This will enable emulation of input if the executable speed.exe is running)
 
-`blacklist=steam.exe` (This will prevent SWICD from emulating input if steam is running)
+### "combined"
+This mode uses both a blacklist and a whitelist.  
 
 ## Section "actions"
 The actions section is used to assign button presses to specific actions. Actions execute regardless of any emulation in progress.
