@@ -26,4 +26,4 @@ When Whitelist or Combined mode is used, whitelist an application by clicking on
 Combined mode uses both the whitelist and blacklist.
 
 ## HID Hiding
-Work in Progress
+Work in Progress (HIDHide will prevent Steam from grabbing input of the internal controller. This can lead to doubled inputs.)
