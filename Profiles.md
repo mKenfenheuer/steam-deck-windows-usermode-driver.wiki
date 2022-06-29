@@ -31,13 +31,13 @@ Axis mappings allow you to assign control to any Steam Deck hardware button with
 * Right Trigger
 
 **Xbox Controller Buttons with Axis:**
-![Xbox Controller Axis Buttons](https://xboxondeck.com/wp-content/uploads/2022/06/Xbox-Axis.png)
 * Left Thumbstick (left/right) 
 * Left Thumbstick (up/down)
 * Right Thumbstick (left/right)
 * Right Thumbstick (up/down)
 * Left Trigger
 * Right Trigger
+![Xbox Controller Axis Buttons](https://xboxondeck.com/wp-content/uploads/2022/06/Xbox-Axis.png)
 
 ## Button Mappings
 
