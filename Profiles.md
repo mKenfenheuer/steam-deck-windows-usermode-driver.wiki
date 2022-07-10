@@ -3,7 +3,7 @@ Profiles allow you to set specific input mappings on a per game basis when a mat
 ## Profile Settings
 
 ### Disable Lizard Mode
-Lizard mode allows the Steam Deck Controller to fall back to its lizard brain (mouse and keyboard emulation). When this mode is not marked as disabled the right trackpad is used for mouse movement, the right trigger is the left mouse button, and the dpad emulates the up, down, left, and right arrow keys of the keyboard. Place a checkmark in the box to disable Lizard Mode (disabling can prevent double input in games that use the dpad). 
+Lizard mode allows the Steam Deck Controller to fall back to its lizard brain (mouse and keyboard emulation). When this mode is not marked as disabled the right trackpad is used for mouse movement, the right trigger is the left mouse button, and the dpad emulates the up, down, left, and right arrow keys of the keyboard. Also A emulates the return and B the back keys on a keyboard. Place a checkmark in the box to disable Lizard Mode (disabling can prevent double input in games that use the dpad). 
 
 ## Axis Mappings
 Axis mappings allow you to assign control to any Steam Deck hardware button with an axis to any Xbox controller axis button.
@@ -35,10 +35,10 @@ Select inverted if you would like the inputs reversed (left is right, up is down
 - Gryo Roll
 - Gryo Pitch
 - Gryo Yaw
-- Q1
-- Q2
-- Q3
-- Q4
+- Q1 (First Quaternion for Gyro rotation)
+- Q2 (Second Quaternion for Gyro rotation)
+- Q3 (Third Quaternion for Gyro rotation)
+- Q4 (Fourth Quaternion for Gyro rotation)
 - L2
 - R2
 
@@ -65,11 +65,11 @@ Button mappings allow you to assign the function of a Steam Deck button to any X
 - Menu
 - View
 - STEAM
-- ...
-- Dpad Up
-- Dpad Left
-- Dpad Right
-- Dpad Down
+- ... (Options Key)
+- D-Pad Up
+- D-Pad Left
+- D-Pad Right
+- D-Pad Down
 - L1
 - R1
 - L2
@@ -101,7 +101,7 @@ Button mappings allow you to assign the function of a Steam Deck button to any X
 - R3
 
 ## Keyboard Mappings
-Coming in version v0.2.5
+Coming in version v0.2.5, experimental support is available to try starting from v0.2.5-beta1
 
 ## Adding a Profile
 1. Click the **+ Add Profile** button in the lower-left corner of the SWICD window while on the Profiles page.  
