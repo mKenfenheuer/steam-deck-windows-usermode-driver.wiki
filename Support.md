@@ -3,7 +3,7 @@ This page will show you how to get support, open an Issue if needed, known issue
 ## How to get support
 Mainly support is provided through the [issues section](https://github.com/mKenfenheuer/steam-deck-windows-usermode-driver/issues). Please adhere the issue templates as precisely as possible (see below).
 
-If you'd like to get in touch with Maximilian or other users directly you are welcome to join the discord server: https://discord.gg/pxgNz53H
+If you'd like to get in touch with all developers or other users directly you are welcome to join the discord server: https://discord.gg/pxgNz53H
 
 ## Issues
 Issues are current (open) and past (closed) issues with SWICD, these can be bugs or feature requests. Looking through closed tickets can sometimes help you find a resolution to a problem that you are having.
@@ -23,14 +23,14 @@ Please use the issue templates when submitting an issue.  Replace the text under
 
 ## Known Bugs
 - Steam still produces controller inputs even if we are hooking the hid device. Therefore with the driver active you will get doubled inputs in BigPicture mode and steam games if the driver is not disabled by config.
-- The driver sometimes fails to grab the serial number / fails to initialize. Make sure steam is closed when launching the driver. If that doesnt help, reboot.
+- The driver sometimes fails to grab the serial number / fails to initialize. Make sure steam is closed when launching the driver. If that doesn't help, reboot.
 
-For a list of more known bugs please visit the [Open Issues](https://github.com/mKenfenheuer/steam-deck-windows-usermode-driver/issues?q=is%3Aopen+is%3Aissue) page
+For a list of more known bugs please visit the [Open Issues](https://github.com/mKenfenheuer/steam-deck-windows-usermode-driver/issues?q=is%3Aopen+is%3Aissue) page or the [Known Issues tracker](https://github.com/mKenfenheuer/steam-deck-windows-usermode-driver/issues/18)
 
 ## Frequently Asked Questions / Common Issues
 Q. I am getting double inputs, or unexepected inputs
 
-A. Try disabling Lizard Mode.  This can cause double inputs.  Lizard mode will also cause the right trigger (left-click) to scroll downwards on some Windows applications.  You can fix this by mapping **R2** to **None** while Lizard Mode is enabled.
+A. Try disabling Lizard Mode.  This can cause double inputs.  Lizard mode will also cause the right trigger (left-click) to scroll downwards on some Windows applications.  You can fix this by mapping **R2** to **None** while Lizard Mode is enabled. Furthermore, check if SteamInput is active. If so, try to use HIDHide to block steam from accessing the controller or add the games executable to the blacklist to disable controller emulation if you prefer SteamInput.
 
 Q. The controller is not working in any games
 
