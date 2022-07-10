@@ -26,3 +26,6 @@ Combined mode uses both the whitelist and blacklist.
 
 ## HID Hiding
 Work in Progress (HIDHide will prevent Steam from grabbing input of the internal controller. This can lead to doubled inputs.)
+
+As a workaround you can install the [HIDHide driver](https://github.com/ViGEm/HidHide) and hide the decks controller using the HIDHide driver configuration gui.
+**Do not forget to whitelist the SWICD.exe!**
