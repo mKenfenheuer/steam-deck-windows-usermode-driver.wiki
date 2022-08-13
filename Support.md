@@ -3,7 +3,7 @@ This page will show you how to get support, open an Issue if needed, known issue
 ## How to get support
 Mainly support is provided through the [issues section](https://github.com/mKenfenheuer/steam-deck-windows-usermode-driver/issues). Please adhere the issue templates as precisely as possible (see below).
 
-If you'd like to get in touch with all developers or other users directly you are welcome to join the discord server: https://discord.gg/pxgNz53H
+If you'd like to get in touch with all developers or other users directly you are welcome to join the discord server: https://discord.gg/tnexk5bN52
 
 ## Issues
 Issues are current (open) and past (closed) issues with SWICD, these can be bugs or feature requests. Looking through closed tickets can sometimes help you find a resolution to a problem that you are having.
